@@ -1,0 +1,42 @@
+# Build outputs and caches
+build*/
+**/build*/
+**/__pycache__/
+*.pyc
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Local environment and IDE files
+.DS_Store
+.env
+.env.*
+!*.env.example
+*.pem
+*.key
+
+# External model weights, compiled contexts, and SDK artifacts
+artifacts/
+checkpoints/
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+*.dlc
+*.mllm
+*.npz
+*.apk
+*.dex
+
+# Experiment logs, traces, and manuscript working files
+manuscript/
+results/
+result/
+reviews/
+sample_outputs/
+*.log
+*.perfetto-trace
+*.pdf
+*.tex

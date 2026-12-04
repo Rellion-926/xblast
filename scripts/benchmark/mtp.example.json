@@ -1,0 +1,19 @@
+{
+  "device_dir": "/data/local/tmp/xblast",
+  "env": {
+    "LD_LIBRARY_PATH": "/data/local/tmp/xblast/lib",
+    "ADSP_LIBRARY_PATH": "/data/local/tmp/xblast/lib",
+    "XBLAST_MMAP_CONTEXT": "1",
+    "XBLAST_STOP_AT_EOS": "1"
+  },
+  "cases": [
+    {
+      "name": "mtp-0p8b-s1",
+      "argv": ["./xblast-mtp", "model", "inputs/tokens.manifest", "128", "s1", "--optimized", "--ring", "prefill32", "prefill2"]
+    },
+    {
+      "name": "mtp-0p8b-k1",
+      "argv": ["./xblast-mtp", "model", "inputs/tokens.manifest", "128", "fast-mtp", "--optimized", "--ring", "prefill32", "prefill2", "--candidates", "1", "--catchup"]
+    }
+  ]
+}
